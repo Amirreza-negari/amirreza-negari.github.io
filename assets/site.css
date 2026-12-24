@@ -129,7 +129,7 @@ header{min-height:66px;gap:8px}header nav{display:flex;align-items:center;gap:16
   .hero h1{align-self:center;font:650 clamp(27px,7.8vw,34px)/1.2 var(--reading);letter-spacing:-.04em}
   .phone-role{align-self:center;color:var(--a);font:14px/1.55 var(--font);margin-top:7px}
   .phone-affiliation{font:16px/1.5 var(--reading);color:var(--mut);max-width:34ch;text-wrap:balance;margin-top:16px}
-  .hero .intro,.hero .actions a:nth-child(-n+2),.hero .actions svg,.questions h2,.recent .byline a{display:none}
+  .hero .intro,.hero .actions a.primary,.hero .actions svg,.questions h2,.recent .byline a{display:none}
   .hero .mobile-bio{display:block;font:17px/1.53 var(--reading);max-width:34ch;text-wrap:balance;margin:17px auto 0}
   .hero .actions{gap:12px;margin-top:22px;justify-content:center}
   .hero .actions a:not(.primary){justify-content:center;border:1px solid var(--rule);width:118px;font:500 16px var(--reading);color:var(--ink)}

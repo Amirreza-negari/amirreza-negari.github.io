@@ -78,7 +78,7 @@ defaultContentLanguageInSubdir = false
 
     [[languages.en.menu.main]]
       identifier = "software"
-      name = "Software"
+      name = "Side Projects"
       url = "/software/"
       weight = 45
 
