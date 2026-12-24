@@ -112,3 +112,41 @@ header{min-height:66px;gap:8px}header nav{display:flex;align-items:center;gap:16
   .recent .row a{font-size:12px}
   .panel .list>.row{grid-template-columns:1fr}
 }
+
+.mobile-bio{display:none}
+@media(max-width:740px){
+  header,main,footer{width:min(87%,490px)}
+  header{border:0;min-height:62px}
+  header nav{gap:12px}
+  header .logo svg,.browse svg,.browse kbd,.crumb,dialog #filter,dialog kbd,footer .status{display:none}
+  header nav .browse{order:3;color:var(--a)}
+  header nav .browse:after{content:"";width:15px;height:6px;border-block:1.5px solid}
+  dialog{width:min(90%,410px);padding:20px}
+  #choices button{border-top:1px solid var(--rule);min-height:50px;font:17px var(--reading)}
+  .hero{display:flex;flex-direction:column;align-items:center;text-align:center;gap:0;padding:28px 0 38px}
+  .hero figure{order:-1;width:104px;margin:0 0 20px;background:none;box-shadow:none}
+  .hero figure img.portrait{width:104px;height:104px;object-fit:cover;border-radius:50%!important;object-position:50% 30%}
+  .hero h1{align-self:center;font:650 clamp(26px,7.4vw,34px)/1.2 var(--reading);letter-spacing:-.04em}
+  .phone-role{align-self:center;color:var(--a);font:14px/1.55 var(--font);margin-top:7px}
+  .phone-affiliation{font:15px/1.55 var(--reading);color:var(--mut);max-width:33ch;text-wrap:balance;margin-top:16px}
+  .hero .intro,.hero .actions a:nth-child(-n+2),.hero .actions svg,.questions h2,.recent .byline{display:none}
+  .hero .mobile-bio{display:block;font:17px/1.53 var(--reading);max-width:34ch;text-wrap:balance;margin:17px auto 0}
+  .hero .actions{gap:12px;margin-top:22px;justify-content:center}
+  .hero .actions a:not(.primary){justify-content:center;border:1px solid var(--rule);width:108px;font:500 15px var(--reading);color:var(--ink)}
+  .hero .actions a:last-child{background:var(--a);color:var(--bg);border-color:transparent}
+  .block h2:before{content:none}
+  .block h2,.recent .row h2{font:600 19px/1.4 var(--reading)}
+  .recent{padding:26px 0 32px}
+  .recent .row a{font-size:13px}
+  .recent .paper{padding:17px 0;border:none}
+  .recent .paper+.paper{border-top:1px solid var(--rule)}
+  .recent .paper h3{margin:0;font:500 17px/1.5 var(--reading)}
+  .recent .paper h3 a{flex:1}
+  .recent .paper h3 a:after{content:" ↗";color:var(--a);font-size:14px}
+  .recent .paper-id{font-size:13px;flex-basis:4ch}
+  .questions{padding:14px 0}
+  .phone-research{margin:0;display:grid}
+  .phone-research a{display:flex;align-items:center;min-height:48px;font:16px var(--reading)}
+  html[dir=rtl] .hero h1{letter-spacing:0}
+  html[dir=rtl] .phone-role,header #lang{font:15px var(--reading)}
+}
