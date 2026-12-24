@@ -124,7 +124,10 @@ q('footer').insertAdjacentHTML('beforeend','<div class="status"><button onclick=
 }
 const dlg=q('dialog'),themes=[['moss','Moss','#0e0e14','#aed277'],['tokyo','Tokyo Night','#181a28','#7aa2f7'],['gruv','Gruvbox','#22211f','#fabd2f'],['paper','Paper','#f6f3e7','#176956']]
 function theme(id){document.body.dataset.theme=id;try{localStorage.setItem('negariScholarPalette',id)}catch{}}
-try{theme(localStorage.getItem('negariScholarPalette')||'moss')}catch{}
+try{
+  const savedTheme=localStorage.getItem('negariScholarPalette')
+  if(themes.some(([id])=>id===savedTheme))document.body.dataset.theme=savedTheme
+}catch{}
 function picker(colors){
 dlg.innerHTML=`<div class="row"><b id="pickerTitle">${colors?L('Choose theme','انتخاب پوسته'):L('Go to page','انتخاب صفحه')}</b><button onclick="dlg.close()">Esc ×</button></div>`+(colors?'':'<input type=search id=filter aria-label="'+L('Find page','یافتن صفحه')+'" placeholder="'+L('Find a page…','نام صفحه…')+'">')+'<div id=choices></div>'
 let box=q('#choices'),input=q('#filter')
