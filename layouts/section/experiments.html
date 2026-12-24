@@ -1,0 +1,22 @@
+{{- define "main" }}
+{{- $fa := eq .Lang "fa" }}
+<section class="experiments-page">
+  <header class="page-header experiments-header">
+    {{ partial "breadcrumbs.html" . }}
+    <h1>{{ .Title }}</h1>
+    <p class="post-description">{{ if $fa }}اینجا از پروژه‌های جانبی و تجربه‌هایم با هوش مصنوعی می‌نویسم. هر دو پروژه را می‌توانید در مرورگر امتحان کنید.{{ else }}A few side projects and experiments with AI. You can try both in your browser.{{ end }}</p>
+  </header>
+  <div class="experiments-list">
+    <article>
+      <h2><a href="/squid/"><bdi>sQuid</bdi> ↗</a></h2>
+      <p>{{ if $fa }}اگر هر عضو تیم یک دستیار هوش مصنوعی داشته باشد، همکاری چطور پیش می‌رود؟ پروژه‌ای را باز کنید و روی <bdi>Run team</bdi> بزنید تا ببینید اعضای تیم و دستیارهایشان چطور با هم یک وب‌سایت می‌سازند.{{ else }}What happens when everyone on a team brings their own AI agent? Open the trail guide project and select <strong>Run team</strong> to watch people and their agents build a website together.{{ end }}</p>
+      <p><a href="/squid/">{{ if $fa }}امتحان کردن <bdi>sQuid</bdi>{{ else }}Try the sQuid demo{{ end }} →</a></p>
+    </article>
+    <article>
+      <h2><a href="/hpc-companion/"><bdi>HPC Companion</bdi> ↗</a></h2>
+      <p>{{ if $fa }}برنامه‌ای برای مک که ویرایش کد، مدیریت فایل‌ها و اجرای محاسبات روی خوشه‌های پردازشی را یک‌جا جمع می‌کند. در نمونهٔ <bdi>Spin lattice</bdi> کد را تغییر دهید و ارسال یک کار به <bdi>Slurm</bdi> را با داده‌های آزمایشی شبیه‌سازی کنید.{{ else }}A Mac app for editing code, managing remote files and running jobs on a computing cluster. Open <strong>Spin lattice</strong> to edit a simulation and submit a mock Slurm job using sample data.{{ end }}</p>
+      <p><a href="/hpc-companion/">{{ if $fa }}امتحان کردن <bdi>HPC Companion</bdi>{{ else }}Try the HPC Companion demo{{ end }} →</a></p>
+    </article>
+  </div>
+</section>
+{{- end }}

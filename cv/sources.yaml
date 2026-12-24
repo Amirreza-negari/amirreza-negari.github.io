@@ -35,6 +35,7 @@ papers:
     - {arxiv: '2112.09209', doi: '10.1103/PhysRevLett.128.225701', published: 2022-06-03}
     - {arxiv: '2012.12911', doi: '10.1103/PhysRevLett.127.217003', published: 2021-11-16}
   preprints:
+    - {arxiv: '2611.03811', submitted: 2026-11-02}
     - {arxiv: '2610.18983', submitted: 2026-10-13}
     - {arxiv: '2610.06758', submitted: 2026-10-05}
     - {arxiv: '2610.03630', submitted: 2026-10-02}
@@ -44,7 +45,7 @@ papers:
     - {arxiv: '2601.10792', submitted: 2026-01-15}
   verification: Author lists, titles, dates and status checked against individual arXiv and APS records. Summaries describe collaborative papers, not individual implementation claims.
   qualifications:
-    - Paper 13 retains partial logical information; do not claim full recovery.
+    - Paper 14 retains partial logical information; do not claim full recovery.
     - Equal-contribution markers apply only to the symmetry and Chiral Ising papers.
     - Use published titles for the 2021 AQMC and 2026 symmetry articles.
 presentations:

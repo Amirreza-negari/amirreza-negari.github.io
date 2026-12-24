@@ -77,6 +77,12 @@ defaultContentLanguageInSubdir = false
       weight = 40
 
     [[languages.en.menu.main]]
+      identifier = "experiments"
+      name = "Experiments"
+      url = "/experiments/"
+      weight = 45
+
+    [[languages.en.menu.main]]
       identifier = "contact"
       name = "Contact"
       url = "/contact/"
@@ -120,6 +126,12 @@ defaultContentLanguageInSubdir = false
       name = "رزومه"
       url = "/fa/cv/"
       weight = 40
+
+    [[languages.fa.menu.main]]
+      identifier = "experiments"
+      name = "تجربه‌ها"
+      url = "/fa/experiments/"
+      weight = 45
 
     [[languages.fa.menu.main]]
       identifier = "contact"
