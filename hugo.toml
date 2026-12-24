@@ -11,7 +11,7 @@ defaultContentLanguageInSubdir = false
   author = "Amirreza Negari"
   description = "Amirreza Negari is a theoretical physicist and postdoctoral fellow at the Institute for Quantum Computing in the Quantum Interactions Theory Group."
   keywords = ["Amirreza Negari", "Amir-Reza Negari", "theoretical physicist", "Institute for Quantum Computing", "Quantum Interactions Theory Group", "quantum information", "quantum matter", "quantum error correction", "entanglement theory", "fermionic Gaussian states"]
-  images = ["/images/profile/amirreza-negari-profile-photo.jpg"]
+  images = ["/images/profile/scholar.jpg"]
   defaultTheme = "dark"
   label.text = "Home"
   label.iconSVG = """<svg class="home-icon" xmlns="http://www.w3.org/2000/svg" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3 10.5 9-7 9 7"/><path d="M5 9.5V20h14V9.5"/><path d="M9.5 20v-6h5v6"/></svg>"""
@@ -77,9 +77,9 @@ defaultContentLanguageInSubdir = false
       weight = 40
 
     [[languages.en.menu.main]]
-      identifier = "experiments"
-      name = "Experiments"
-      url = "/experiments/"
+      identifier = "software"
+      name = "Software"
+      url = "/software/"
       weight = 45
 
     [[languages.en.menu.main]]
@@ -101,7 +101,7 @@ defaultContentLanguageInSubdir = false
       DateFormat = ":date_long"
       description = "امیررضا نگاری فیزیک‌دان نظری و پژوهشگر پسادکتری در مؤسسه محاسبات کوانتومی دانشگاه واترلو و عضو گروه برهم‌کنش‌های کوانتومی است."
       keywords = ["امیررضا نگاری", "امیر رضا نگاری", "امیر-رضا نگاری", "فیزیک‌دان نظری", "پژوهشگر پسادکتری", "مؤسسه محاسبات کوانتومی", "دانشگاه واترلو", "گروه برهم‌کنش‌های کوانتومی", "اطلاعات کوانتومی", "ماده کوانتومی", "تصحیح خطای کوانتومی", "درهم‌تنیدگی", "حالت‌های گاوسی فرمیونی"]
-      images = ["/images/profile/amirreza-negari-profile-photo.jpg"]
+      images = ["/images/profile/scholar.jpg"]
 
     [[languages.fa.menu.main]]
       identifier = "research"
@@ -128,9 +128,9 @@ defaultContentLanguageInSubdir = false
       weight = 40
 
     [[languages.fa.menu.main]]
-      identifier = "experiments"
-      name = "تجربه‌ها"
-      url = "/fa/experiments/"
+      identifier = "software"
+      name = "نرم‌افزارها"
+      url = "/fa/software/"
       weight = 45
 
     [[languages.fa.menu.main]]

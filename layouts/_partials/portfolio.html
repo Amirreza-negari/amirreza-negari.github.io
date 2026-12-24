@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="{{ .Lang }}" dir="{{ if eq .Lang "fa" }}rtl{{ else }}ltr{{ end }}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{ if not .IsHome }}{{ .Title }} · {{ end }}{{ .Site.Title }}</title>
+<meta name="description" content="{{ .Description | default .Site.Params.description }}">
+<link rel="canonical" href="{{ .Permalink }}">
+{{ range .AllTranslations }}<link rel="alternate" hreflang="{{ .Lang }}" href="{{ .Permalink }}">{{ end }}
+<meta property="og:title" content="{{ .Title }}">
+<meta property="og:image" content="{{ "images/profile/scholar.jpg" | absURL }}">
+<meta property="og:url" content="{{ .Permalink }}">
+{{ $style := resources.Get "site.css" | fingerprint }}
+{{ $script := resources.Get "site.js" | fingerprint }}
+<link rel="stylesheet" href="{{ $style.RelPermalink }}">
+<script defer src="{{ $script.RelPermalink }}"></script>
+</head>
+<body>
+<header></header><dialog aria-labelledby="pickerTitle"></dialog>
+<main tabindex="-1">
+<h1>{{ .Title }}</h1><p>{{ .Description }}</p>
+<nav style="display:flex"><a href="{{ .Site.Home.RelPermalink }}">{{ .Site.Title }}</a>{{ range .Site.Menus.main }}<a href="{{ .URL }}">{{ .Name }}</a>{{ end }}</nav>
+<p><a href="/files/Amir-Reza_Negari_CV.pdf">CV (PDF)</a> · <a href="mailto:anegari@uwaterloo.ca">anegari@uwaterloo.ca</a></p>
+{{ .Content }}
+</main>
+<footer></footer><div role="status" id="msg"></div>
+</body></html>
