@@ -1,4 +1,4 @@
 ---
 title: "Software"
-aliases: ["/experiments/"]
+aliases: ["/experiments/", "/fa/software/", "/fa/experiments/"]
 ---

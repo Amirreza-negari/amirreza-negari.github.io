@@ -1,4 +1,5 @@
 ---
+aliases: ["/fa/research/"]
 title: "Research"
-description: "Research on mixed-state phases, quantum memories, entanglement nonadditivity, fermionic quantum information, learnability, and Gaussian approximation methods."
+description: "Numerical methods and quantum information theory for studying emergence, entanglement and phases of quantum matter."
 ---

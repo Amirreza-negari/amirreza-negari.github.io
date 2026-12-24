@@ -1,4 +1,5 @@
 ---
+aliases: ["/fa/collaborators/"]
 title: "Collaborators"
 ---
 

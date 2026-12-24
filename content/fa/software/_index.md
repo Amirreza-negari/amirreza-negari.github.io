@@ -1,4 +1,0 @@
----
-title: "نرم‌افزارها"
-aliases: ["/experiments/"]
----

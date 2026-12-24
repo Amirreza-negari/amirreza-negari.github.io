@@ -1,4 +1,5 @@
 ---
+aliases: ["/fa/papers/"]
 title: "Papers"
 ---
 

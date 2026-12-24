@@ -1,4 +1,5 @@
 ---
+aliases: ["/fa/contact/"]
 title: "Contact"
 ---
 
