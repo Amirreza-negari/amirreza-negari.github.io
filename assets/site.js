@@ -121,11 +121,22 @@ document.querySelectorAll('a[href^="#"]').forEach(a=>{if(a.hash=='#'+page)a.setA
 q('footer').insertAdjacentHTML('beforeend','<div class="status"><button onclick="picker(false)"><kbd>/</kbd> '+'Go to page'+'</button><button onclick="picker(true)"><kbd>T</kbd> '+'Themes'+'</button></div>')
 }
 const dlg=q('dialog'),themes=[['moss','Moss','#0e0e14','#aed277'],['tokyo','Tokyo Night','#181a28','#7aa2f7'],['gruv','Gruvbox','#22211f','#fabd2f'],['paper','Paper','#f6f3e7','#176956']]
-function theme(id){document.body.dataset.theme=id;try{localStorage.setItem('negariScholarPalette',id)}catch{}}
+const phoneLayout=matchMedia('(max-width:740px)')
+let chosenTheme
 try{
-  const savedTheme=localStorage.getItem('negariScholarPalette')
-  if(themes.some(([id])=>id===savedTheme))document.body.dataset.theme=savedTheme
+  const saved=localStorage.getItem('negariScholarPalette')
+  if(themes.some(([id])=>id===saved))chosenTheme=saved
 }catch{}
+function applyTheme(){
+  document.body.dataset.theme=chosenTheme||(phoneLayout.matches?'tokyo':'gruv')
+}
+function theme(id){
+  chosenTheme=id
+  applyTheme()
+  try{localStorage.setItem('negariScholarPalette',id)}catch{}
+}
+applyTheme()
+phoneLayout.addEventListener('change',applyTheme)
 dlg.addEventListener('click',event=>{
   if(event.target!==dlg)return
   const r=dlg.getBoundingClientRect()
